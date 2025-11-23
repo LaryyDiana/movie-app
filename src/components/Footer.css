@@ -1,0 +1,58 @@
+:root {
+  --purple-dark: #560d79;
+  --purple: #7a1fa2;
+  --purple-light: #ac39ac;
+  --white: #fff;
+}
+
+.footer {
+  background: linear-gradient(90deg, var(--purple-dark), var(--purple));
+  padding: 25px 0;
+  margin-top: 50px;
+  color: var(--white);
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.footer-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-logo img {
+  width: 45px;
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.3));
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: var(--purple-light);
+}
+
+.footer-copy {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-top: 15px;
+}
